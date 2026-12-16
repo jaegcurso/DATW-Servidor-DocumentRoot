@@ -3,7 +3,7 @@ ini_set('display_errors', 1);
 error_reporting(E_ALL);
 
 // 1. Array asociativo con el nombre del lenguaje y su año de aparición
-$lenguajes = [
+$languages = [
     "PHP" => 1995,
     "Java" => 1995,
     "Python" => 1991,
@@ -13,26 +13,26 @@ $lenguajes = [
 ];
 
 // 2. Añado un nuevo lenguaje al catálogo
-$lenguajes["TypeScript"] = 2012;
+$languages["TypeScript"] = 2012;
 
 // 3. Obtengo el año actual y el total de lenguajes
-$anioActual = (int)date("Y");
-$totalLenguajes = count($lenguajes);
+$actualYear = (int)date("Y");
+$totalLanguages = count($languages);
 
 // 4. Construyo las tarjetas recorriendo clave => valor con Heredoc
-$tarjetas = "";
-foreach ($lenguajes as $nombre => $anio) {
-    $nombreSeguro = htmlspecialchars($nombre);
-    $aniosTranscurridos = $anioActual - $anio;
+$cards = "";
+foreach ($languages as $name => $year) {
+    $secureName = htmlspecialchars($name);
+    $elapsedYears = $actualYear - $year;
 
-    $tarjetas .= <<<HTML
+    $cards .= <<<HTML
         <div class="col-md-4">
             <div class="card h-100 shadow-sm">
                 <div class="card-body text-center">
                     <div class="display-6 text-primary">&lt;/&gt;</div>
-                    <h3 class="card-title mt-2">$nombreSeguro</h3>
-                    <p class="card-text mb-1">Año de aparición: <strong>$anio</strong></p>
-                    <p class="card-text text-muted">Antigüedad: <strong>$aniosTranscurridos años</strong></p>
+                    <h3 class="card-title mt-2">$secureName</h3>
+                    <p class="card-text mb-1">Año de aparición: <strong>$year</strong></p>
+                    <p class="card-text text-muted">Antigüedad: <strong>$elapsedYears años</strong></p>
                 </div>
             </div>
         </div>
@@ -51,11 +51,11 @@ foreach ($lenguajes as $nombre => $anio) {
 <div class="container">
     <h1 class="mb-3">Historia de los lenguajes de programación</h1>
 
-    <p class="lead">Total de lenguajes en el catálogo: <strong><?= $totalLenguajes ?></strong></p>
+    <p class="lead">Total de lenguajes en el catálogo: <strong><?= $totalLanguages ?></strong></p>
 
     <section class="box">
         <div class="row g-3">
-            <?= $tarjetas ?>
+            <?= $cards ?>
         </div>
     </section>
 </div>
