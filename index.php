@@ -4,12 +4,12 @@ error_reporting(E_ALL);
 
 // 1. Array asociativo con el nombre del lenguaje y su año de aparición
 $languages = [
-    "PHP" => 1995,
-    "Java" => 1995,
-    "Python" => 1991,
-    "JavaScript" => 1995,
-    "C" => 1972,
-    "Kotlin" => 2011
+        "PHP" => 1995,
+        "Java" => 1995,
+        "Python" => 1991,
+        "JavaScript" => 1995,
+        "C" => 1972,
+        "Kotlin" => 2011
 ];
 
 // 2. Añado un nuevo lenguaje al catálogo
