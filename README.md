@@ -1,38 +1,32 @@
-# DATW-Servidor - Ejercicios de Arrays y Explorador de DocumentRoot
+# Ejercicio 003 - Catálogo multidimensional con logos SVG y enlaces
 
-Esta es una práctica de Desarrollo de Aplicaciones con Tecnologías Web (módulo de entorno servidor) organizada por ramas en Git (usando SHA-256) para resolver los ejercicios de arrays en PHP y construir de forma progresiva un acceso gráfico a mi ***DocumentRoot***.
+Tercera fase de la práctica de Desarrollo de Aplicaciones con Tecnologías Web (entorno servidor). En esta rama se reestructura el proyecto con gestión de dependencias mediante `npm`, logos vectoriales locales y una estructura de datos multidimensional.
 
-## Estado actual del proyecto
+## Qué se implementa en esta rama
 
-De momento he completado las tres primeras ramas evolutivas separando la lógica PHP (con Heredoc y variables en inglés) de la vista HTML (haz clic en cada rama para ver su código directamente en GitHub):
+- **Arrays multidimensionales asociativos:** estructura `nombre => [year, descripcion, imagen, web]` para almacenar toda la ficha técnica de cada lenguaje.
+- **Gestión de dependencias con `npm`:** instalación local de Bootstrap 5.3.8 (`package.json`) ignorando `node_modules/` en Git mediante `.gitignore`.
+- **Logos SVG locales:** integración de los logotipos vectoriales oficiales (`img/*.svg`) en tarjetas de estilo claro con enlace externo seguro (`rel="noopener noreferrer"`) a cada web oficial.
+- **Enlaces de navegación:** revisar [`ejercicio-001`](https://github.com), [`ejercicio-002`](https://github.com) o volver al índice general en [`main`](https://github.com).
 
-- **[`ejercicio-001`](https://github.com/jaegcurso/DATW-Servidor-DocumentRoot/tree/ejercicio-001) (Mi catálogo de lenguajes):** manejo de arrays indexados, conteo de elementos con `count()` y generación dinámica de tarjetas mediante `foreach`.
-- **[`ejercicio-002`](https://github.com/jaegcurso/DATW-Servidor-DocumentRoot/tree/ejercicio-002) (Historia de los lenguajes):** evolución a arrays asociativos (`clave => valor`), cálculo dinámico de antigüedad con `date("Y")` y tarjetas adaptadas.
-- **[`ejercicio-003`](https://github.com/jaegcurso/DATW-Servidor-DocumentRoot/tree/ejercicio-003) (Catálogo multidimensional con logos SVG y enlaces):** uso de arrays multidimensionales asociativos (`nombre => [datos]`), integración de Bootstrap 5.3.8 en local mediante `npm`, y tarjetas con los logos SVG oficiales de cada lenguaje y enlaces a su web.
-
-## Estructura actual
+## Estructura en esta rama
 
 ```text
 proyecto/
 ├── img/                    # Logos SVG de los lenguajes de programación
 ├── node_modules/           # Dependencias instaladas con npm (ignoradas en Git)
 ├── .gitignore              # Exclusión de node_modules/
-├── index.php               # Lógica PHP y vista HTML del ejercicio de la rama activa
+├── index.php               # Lógica PHP (array multidimensional) y vista HTML
 ├── package.json            # Dependencias del proyecto (Bootstrap 5.3.8)
 ├── package-lock.json       # Versiones exactas de las dependencias
-└── README.md               # Este archivo
+└── README.md               # Documentación de esta rama
 ```
 
 ## Cómo probarlo en local
 
-1. Clonar el repositorio dentro de `/var/www/html/` (o en la carpeta pública de tu servidor local con PHP):
+1. Cambiar a esta rama e instalar las dependencias locales:
    ```bash
-   git clone git@github.com:jaegcurso/DATW-Servidor-DocumentRoot.git
-   ```
-2. Entrar en la carpeta `proyecto`, cambiar a la rama del ejercicio que quieras revisar e instalar las dependencias en local (necesario a partir de `ejercicio-003`):
-   ```bash
-   cd DATW-Servidor/p1/proyecto
-   git switch ejercicio-003   # o ejercicio-001, ejercicio-002
+   git switch ejercicio-003
    npm install
    ```
-3. Abrir en el navegador `http://localhost/DATW-Servidor/p1/proyecto/`.
+2. Abrir en el navegador `http://localhost/DATW-Servidor/p1/proyecto/`.
