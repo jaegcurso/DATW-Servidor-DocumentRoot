@@ -6,9 +6,9 @@ Esta es una práctica de Desarrollo de Aplicaciones con Tecnologías Web (módul
 
 De momento he completado las tres primeras ramas evolutivas separando la lógica PHP (con Heredoc y variables en inglés) de la vista HTML (haz clic en cada rama para ver su código directamente en GitHub):
 
-- **[`ejercicio-001`](https://github.com) (Mi catálogo de lenguajes):** manejo de arrays indexados, conteo de elementos con `count()` y generación dinámica de tarjetas mediante `foreach`.
-- **[`ejercicio-002`](https://github.com) (Historia de los lenguajes):** evolución a arrays asociativos (`clave => valor`), cálculo dinámico de antigüedad con `date("Y")` y tarjetas adaptadas.
-- **[`ejercicio-003`](https://github.com) (Catálogo multidimensional con logos SVG y enlaces):** uso de arrays multidimensionales asociativos (`nombre => [datos]`), integración de Bootstrap 5.3.8 en local mediante `npm`, y tarjetas con los logos SVG oficiales de cada lenguaje y enlaces a su web.
+- **[`ejercicio-001`](https://github.com/jaegcurso/DATW-Servidor-DocumentRoot/tree/ejercicio-001) (Mi catálogo de lenguajes):** manejo de arrays indexados, conteo de elementos con `count()` y generación dinámica de tarjetas mediante `foreach`.
+- **[`ejercicio-002`](https://github.com/jaegcurso/DATW-Servidor-DocumentRoot/tree/ejercicio-002) (Historia de los lenguajes):** evolución a arrays asociativos (`clave => valor`), cálculo dinámico de antigüedad con `date("Y")` y tarjetas adaptadas.
+- **[`ejercicio-003`](https://github.com/jaegcurso/DATW-Servidor-DocumentRoot/tree/ejercicio-003) (Catálogo multidimensional con logos SVG y enlaces):** uso de arrays multidimensionales asociativos (`nombre => [datos]`), integración de Bootstrap 5.3.8 en local mediante `npm`, y tarjetas con los logos SVG oficiales de cada lenguaje y enlaces a su web.
 
 ## Estructura actual
 
