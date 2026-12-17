@@ -6,44 +6,38 @@ $languages = [
         "PHP" => [
                 "year" => 1995,
                 "descripcion" => "Desarrollo web en el servidor",
-                "imagen" => '<i class="fa-brands fa-php"></i>',
-                "web" => "https://www.php.net"
+                "imagen" => "img/php.svg",
+                "web" => "https://php.net"
         ],
         "Java" => [
                 "year" => 1995,
                 "descripcion" => "Aplicaciones multiplataforma",
-                "imagen" => '<i class="fa-brands fa-java"></i>',
+                "imagen" => "img/java.svg",
                 "web" => "https://java.com"
         ],
         "Python" => [
                 "year" => 1991,
                 "descripcion" => "Inteligencia artificial y automatización",
-                "imagen" => '<i class="fa-brands fa-python"></i>',
+                "imagen" => "img/python.svg",
                 "web" => "https://python.org"
         ],
         "JavaScript" => [
                 "year" => 1995,
                 "descripcion" => "Aplicaciones web interactivas",
-                "imagen" => '<i class="fa-brands fa-js"></i>',
+                "imagen" => "img/javascript.svg",
                 "web" => "https://mozilla.org"
         ],
         "C" => [
                 "year" => 1972,
                 "descripcion" => "Programación de sistemas",
-                "imagen" => '<i class="fa-solid fa-code"></i>',
+                "imagen" => "img/c.svg",
                 "web" => "https://open-std.org"
         ],
         "Kotlin" => [
                 "year" => 2011,
                 "descripcion" => "Aplicaciones Android y multiplataforma",
-                "imagen" => '<i class="fa-solid fa-mobile-screen"></i>',
+                "imagen" => "img/kotlin.svg",
                 "web" => "https://kotlinlang.org"
-        ],
-        "Rust" => [
-                "year" => 2010,
-                "descripcion" => "Programación de sistemas segura y concurrente",
-                "imagen" => '<i class="fa-brands fa-rust"></i>',
-                "web" => "https://rust-lang.org"
         ]
 ];
 
@@ -54,8 +48,8 @@ foreach ($languages as $title => $info) {
     $htmlCards .= <<<HTML
     <div class="col-md-4 mb-4">
         <div class="card h-100 shadow-sm border-0">
-            <div class="card-img-top bg-primary bg-opacity-10 text-primary d-flex align-items-center justify-content-center fs-1" style="height: 140px;">
-                {$info['imagen']}
+            <div class="card-img-top bg-light border-bottom d-flex align-items-center justify-content-center p-3" style="height: 140px;">
+                <img src="{$info['imagen']}" alt="Logo de $title" style="height: 80px; width: auto;">
             </div>
             <div class="card-body d-flex flex-column">
                 <h5 class="card-title">$title <span class="badge bg-light text-dark border">{$info['year']}</span></h5>
@@ -74,7 +68,6 @@ HTML;
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Catálogo</title>
     <link rel="stylesheet" href="node_modules/bootstrap/dist/css/bootstrap.min.css">
-    <link rel="stylesheet" href="node_modules/@fortawesome/fontawesome-free/css/all.min.css">
 </head>
 <body class="bg-light">
 <main class="container py-5">

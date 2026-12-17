@@ -19,7 +19,6 @@
   },
   "homepage": "https://github.com/jaegcurso/DATW-Servidor-DocumentRoot#readme",
   "dependencies": {
-    "@fortawesome/fontawesome-free": "^7.3.1",
     "bootstrap": "^5.3.8"
   }
 }
