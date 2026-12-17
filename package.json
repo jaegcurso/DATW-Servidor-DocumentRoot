@@ -1,0 +1,25 @@
+{
+  "name": "proyecto",
+  "version": "1.0.0",
+  "description": "Esta es una práctica de Desarrollo de Aplicaciones con Tecnologías Web (módulo de entorno servidor) organizada por ramas en Git (usando SHA-256) para resolver los ejercicios de arrays en PHP y construir de forma progresiva un acceso gráfico a mi ***DocumentRoot***.",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/jaegcurso/DATW-Servidor-DocumentRoot.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/jaegcurso/DATW-Servidor-DocumentRoot/issues"
+  },
+  "homepage": "https://github.com/jaegcurso/DATW-Servidor-DocumentRoot#readme",
+  "dependencies": {
+    "@fortawesome/fontawesome-free": "^7.3.1",
+    "bootstrap": "^5.3.8"
+  }
+}
