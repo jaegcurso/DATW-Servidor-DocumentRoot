@@ -1,32 +1,28 @@
-# DATW-Servidor - Ejercicios de Arrays y Explorador de DocumentRoot
+# Ejercicio 001 - Mi catálogo de lenguajes (Arrays indexados)
 
-Esta es una práctica de Desarrollo de Aplicaciones con Tecnologías Web (módulo de entorno servidor) organizada por ramas en Git (usando SHA-256) para resolver los ejercicios de arrays en PHP y construir de forma progresiva un acceso gráfico a mi ***DocumentRoot***.
+Primera fase de la práctica de Desarrollo de Aplicaciones con Tecnologías Web (entorno servidor). En esta rama se construye un catálogo básico de lenguajes de programación utilizando PHP y Bootstrap 5.3.3 en local.
 
-## Estado actual del proyecto
+## Qué se implementa en esta rama
 
-De momento he completado las dos primeras ramas evolutivas usando Bootstrap 5.3.3 en local y separando la lógica PHP (con Heredoc y variables en inglés) de la vista HTML:
+- **Arrays indexados en PHP:** listado simple de lenguajes de programación.
+- **Conteo dinámico:** uso de `count()` para mostrar el total de elementos en el encabezado.
+- **Generación de vista con `foreach` y Heredoc:** separación de la lógica PHP en la cabecera y el renderizado HTML mediante tarjetas de Bootstrap.
+- **Enlaces de navegación:** acceso rápido al índice general en [`main`](https://github.com) o a la siguiente evolución en [`ejercicio-002`](https://github.com).
 
-- **`ejercicio-001` (Mi catálogo de lenguajes):** manejo de arrays indexados, conteo de elementos con `count()` y generación dinámica de tarjetas mediante `foreach`.
-- **`ejercicio-002` (Historia de los lenguajes):** evolución a arrays asociativos (`clave => valor`), cálculo dinámico de antigüedad con `date("Y")` y tarjetas adaptadas.
-
-## Estructura actual
+## Estructura en esta rama
 
 ```text
 proyecto/
 ├── css/
 │   └── bootstrap.min.css   # Bootstrap 5.3.3 en local
-├── index.php               # Lógica PHP y vista HTML del ejercicio de la rama activa
-└── README.md               # Este archivo
+├── index.php               # Lógica PHP (array indexado) y vista HTML
+└── README.md               # Documentación de esta rama
 ```
 
 ## Cómo probarlo en local
 
-1. Clonar el repositorio dentro de `/var/www/html/` (o en la carpeta pública de tu servidor local con PHP):
+1. Cambiar a esta rama dentro del repositorio:
    ```bash
-   git clone git@github.com:jaegcurso/DATW-Servidor-DocumentRoot.git
+   git switch ejercicio-001
    ```
-2. Cambiar a la rama del ejercicio que quieras revisar:
-   ```bash
-   git switch ejercicio-001   # o ejercicio-002
-   ```
-3. Abrir en el navegador `http://localhost/DATW-Servidor/p1/proyecto/`.
+2. Abrir en el navegador `http://localhost/DATW-Servidor/p1/proyecto/`.
